@@ -1,0 +1,10 @@
+__pycache__/
+*.patch
+record.json
+before/
+after/
+*.tex
+*.bib
+*.pdf
+.env
+.olauth

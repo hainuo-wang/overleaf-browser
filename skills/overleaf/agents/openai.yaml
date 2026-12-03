@@ -1,0 +1,4 @@
+interface:
+  display_name: "Overleaf"
+  short_description: "Edit Overleaf in the built-in browser and keep local diffs"
+  default_prompt: "Use $overleaf to review my project in the built-in browser."
