@@ -8,7 +8,7 @@ import unittest
 from pathlib import Path
 
 
-JOURNAL = Path(__file__).resolve().parents[1] / "skills/overleaf/scripts/journal.py"
+JOURNAL = Path(__file__).resolve().parents[1] / "skills/overleaf-browser/scripts/journal.py"
 
 
 class JournalTests(unittest.TestCase):
